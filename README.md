@@ -67,7 +67,6 @@
 
 **- Hobbies:**
 
-  ✨ Gaming
   ✨ Watching Anime
   ✨ Building Things
   ✨ Pure Offline
